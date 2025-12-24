@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Tailwind</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-white font-poppins">
+    <div class="flex flex-col h-screen gap-32 px-4 pt-8 text-white bg-center bg-cover md:border-b-8 border-darkOrange bg-black/75 bg-blend-darken" style="background-image: url('/assets/hero_image.jpg')">
+        <!-- Navbar -->
+        <nav class="flex items-center justify-between">
+            <div class="text-2xl text-white"><h2 class="font-bold shadow-xl">Vcards<span class="text-darkOrange">pay</span></h2></div>
+            <ul class="items-center justify-between hidden gap-12 md:flex md:justify-between md:gap-8">
+                <li class=""><a href="#" class="transition-colors duration-300 md:pb-2 md:border-b-2 md:border-white hover:border-lightOrange md:hover:text-lightOrange">Menu Link 1</a></li>
+                <li class=""><a href="#" class="transition-colors duration-300 md:pb-2 md:border-b-2 md:border-white hover:border-lightOrange md:hover:text-lightOrange">Menu Link 2</a></li>
+                <li class=""><a href="#" class="transition-colors duration-300 md:pb-2 md:border-b-2 md:border-white hover:border-lightOrange md:hover:text-lightOrange">Menu Link 3</a></li>
+                <li class=""><a href="#" class="transition-colors duration-300 md:pb-2 md:border-b-2 md:border-white hover:border-lightOrange md:hover:text-lightOrange">Menu Link 4</a></li>
+            </ul>
+            <div class="flex items-center justify-between gap-x-1">
+                <button class="px-4 py-2 bg-transparent border rounded-tl-lg rounded-bl-lg text-lightOrange border-lightOrange">Sign Up</button>
+                <button class="px-4 py-2 text-white rounded-tr-lg rounded-br-lg bg-gradient-to-r from-lightOrange to-darkOrange">Log In</button>
+            </div>
+            <button class="md:hidden"><i class="text-2xl text-white fa-solid fa-bars"></i></button>
+        </nav>
+        <!-- text-button Section -->
+         <div class="flex flex-col gap-6 mt-10 md:px-36">
+            <h1 class="text-2xl font-bold text-white uppercase">Lorem ipsum dolor sit amet.</h1>
+            <div class="block w-20 p-0.5 bg-gradient-to-l from-lightOrange to-darkOrange text-darkOrange"></div>
+            <p class="md:text-wrap">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt sed assumenda illo odio libero accusamus. Praesentium voluptas hic vel sunt.</p>
+            <button class="px-4 py-4 text-white bg-gradient-to-r from-lightOrange to-darkOrange rounded-2xl md:w-52">Get Started</button>
+         </div>
+    </div>
+
+    <!---->
+    <div class="flex flex-col items-center justify-center gap-10 px-10 py-16 text-center text-white md:px-32 bg-gradient-to-r from-lightPurple to-darkPurple md:gap-4">
+        <h1 class="text-2xl font-bold md:text-7xl">Vcards<span class="text-darkOrange">pay</span></h1>
+        <div class="block w-20 p-0.5 bg-gradient-to-l from-lightOrange to-darkOrange text-darkOrange mb-12"></div>
+        <p class="md:px-52 md:text-wrap">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Harum sequi facere eaque reiciendis, sunt ipsam alias et sint voluptates possimus aliquam debitis labore ea excepturi, molestias eos est! Nihil nemo hic aliquam laboriosam eum praesentium officiis impedit possimus esse sapiente fugit fuga ea, eaque aliquid laudantium doloribus exercitationem eius voluptate!</p>
+    </div>
+
+     <!-- Items Section -->
+    <div class="flex flex-col items-center gap-1 px-10 py-10 mt-10 md:px-36 md:flex-row md:gap-8 md:justify-between" id="items">
+        <div class="flex flex-col items-center justify-center gap-2 px-3 py-3 border rounded-lg shadow-lg md:w-1/3">
+            <div class="flex items-center justify-center w-20 h-20 rounded-full shadow-xl bg-gradient-to-t from-purple-900 to-purple-500">
+                <i class="text-2xl text-white fa-solid fa-wallet"></i>
+            </div>
+            <h3 class="mt-4 text-2xl font-bold text-center text-purple-800">Secure Wallet</h3>
+            <p class="mt-2 text-center text-gray-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+            <a href="#" class="text-orange-500">Lorem ipsum dolor sit amet?</a>
+        </div>
+        <div class="flex flex-col items-center justify-center gap-2 px-3 py-3 border rounded-lg shadow-lg md:w-1/3">
+            <div class="flex items-center justify-center w-20 h-20 rounded-full shadow-xl bg-gradient-to-t from-purple-900 to-purple-500">
+                <i class="text-2xl text-white fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <h3 class="mt-4 text-2xl font-bold text-center text-purple-800">Easy Payments</h3>
+            <p class="mt-2 text-center text-gray-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+            <a href="#" class="text-orange-500">Lorem ipsum dolor sit amet?</a>
+        </div>
+        <div class="flex flex-col items-center justify-center gap-2 px-3 py-3 border rounded-lg shadow-lg md:w-1/3">
+            <div class="flex items-center justify-center w-20 h-20 rounded-full shadow-xl bg-gradient-to-t from-purple-900 to-purple-500">
+                <i class="text-2xl text-white fa-solid fa-cart-arrow-down"></i>
+            </div>
+            <h3 class="mt-4 text-2xl font-bold text-center text-purple-800">Easy Shopping</h3>
+            <p class="mt-2 text-center text-gray-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+            <a href="#" class="text-orange-500">Lorem ipsum dolor sit amet?</a>
+        </div>
+    </div>
+
+    <!-- Showcase Section -->
+    <div class="flex flex-col gap-10 px-10 py-8 mt-24 bg-gray-200 md:px-36 md:justify-between md:items-center md:gap-4 md:flex-row" id="showcase">
+        <div class="flex flex-col items-center justify-center gap-6 text-center md:w-1/2 md:text-start md:items-start">
+            <h3 class="text-2xl font-bold text-darkPurple">Lorem ipsum dolor sit amet consectetur adipisicing.</h3>
+            <div class="block w-20 p-0.5 bg-gradient-to-l from-lightOrange to-darkOrange text-darkOrange"></div>
+            <p class="text-gray-800">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut facilis nam ex deleniti harum in ea sapiente alias ipsam vero? Quo sed ipsam maxime, totam esse iusto illum corrupti repellat rem corporis quis, quisquam inventore aut. Consectetur perspiciatis eius, architecto quia nisi hic similique, excepturi vero eum nostrum, maxime accusantium.</p>
+            <button class="px-4 py-2 text-white shadow-xl rounded-xl bg-gradient-to-r from-lightOrange to-darkOrange">See More</button>
+        </div>
+        <div class="md:mt-[-150px]">
+            <img src="/assets/mobile-phone-copy-space-held-hand-removebg-preview.png" alt="" class="md:h-[500px] md:w-[1000px]">
+        </div>
+    </div>
+
+     <!-- Showcase Section -->
+      <div class="relative flex flex-col items-center justify-center h-screen gap-4 px-5 py-10 text-center md:items-end md:px-36" style="background-image: url('/assets/pexels-romka-977155-2034373.jpg'); background-size: cover; background-position: center;">
+            <div class="absolute inset-0 bg-gradient-to-br from-lightOrange/30 to-darkPurple/100"></div>
+            <div class="relative z-10 flex flex-col items-center gap-6 md:items-end md:text-end">
+                <h3 class="text-2xl font-bold text-white">Lorem ipsum dolor sit amet consectetur adipisicing.</h3>
+                <div class="block w-20 p-0.5 bg-gradient-to-l from-lightOrange to-darkOrange text-darkOrange"></div>
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut facilis nam ex deleniti harum in ea sapiente alias ipsam vero? Quo sed ipsam maxime, totam esse iusto illum corrupti repellat rem corporis quis, quisquam inventore aut. Consectetur perspiciatis eius, architecto quia nisi hic similique, excepturi vero eum nostrum, maxime accusantium.</p>
+                <button class="px-4 py-2 text-white shadow-xl rounded-xl bg-gradient-to-r from-lightOrange to-darkOrange">See More</button>
+            </div>
+      </div>
+
+      <!-- QR Code Section -->
+       <div class="flex flex-col gap-10 px-10 py-5 bg-gray-200 md:overflow-hidden md:px-36 md:justify-between md:items-center md:gap-4 md:flex-row" id="showcase">
+        <div class="flex flex-col items-center justify-center gap-6 text-center md:w-1/2 md:text-start md:items-start">
+            <h3 class="text-2xl font-bold text-darkPurple">Lorem ipsum dolor sit amet consectetur adipisicing.</h3>
+            <div class="block w-20 p-0.5 bg-gradient-to-l from-lightOrange to-darkOrange text-darkOrange"></div>
+            <p class="text-gray-800">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut facilis nam ex deleniti harum in ea sapiente alias ipsam vero? Quo sed ipsam maxime, totam esse iusto illum corrupti repellat rem corporis quis, quisquam inventore aut. Consectetur perspiciatis eius, architecto quia nisi hic similique, excepturi vero eum nostrum, maxime accusantium.</p>
+            <button class="px-4 py-2 text-white shadow-xl rounded-xl bg-gradient-to-r from-lightOrange to-darkOrange">See More</button>
+        </div>
+        <div class="md:w-1/2">
+            <img src="/assets/qr-code.svg" alt="" class="">
+        </div>
+       </div>
+
+       <!-- logo Section -->
+        <div class="flex flex-wrap items-center justify-center px-10 py-3 mt-24 bg-white gap-y-8 gap-x-4 md:flex-nowrap md:px-36 md:justify-between md:gap-4" id="logo">
+    
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-cc-visa text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-cc-mastercard text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-cc-amazon-pay text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-google-pay text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-gg-circle text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-alipay text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-cc-paypal text-darkPurple hover:text-lightOrange"></i>
+            <i class="flex justify-center w-[40%] md:w-auto text-[80px] md:text-[50px] fa-brands fa-cc-apple-pay text-darkPurple hover:text-lightOrange"></i>
+
+        </div>
+
+        <!-- Footer Section -->
+         <footer class="flex flex-col items-center gap-4 mt-24 bg-gradient-to-r from-lightPurple to-darkPurple md:gap-4">
+            <div class="flex flex-col py-11 gap-11">
+                <h3 class="text-2xl font-bold text-white text-start md:text-center">Follow Us:</h3>
+                <div class="flex gap-8 md:justify-between md:items-center md:px-96">
+                    <div class="md:block hidden w-20 p-0.5 bg-white"></div>
+                    <div class="flex text-2xl text-white md:justify-between md:items-center md:gap-4">
+                        <i class="shadow-xl cursor-pointer hover:transition-all hover:duration-75 hover:ease-out fa-brands fa-facebook hover:text-lightOrange"></i>
+                        <i class="shadow-xl cursor-pointer hover:transition-all hover:duration-75 hover:ease-out fa-brands fa-x-twitter hover:text-lightOrange"></i>
+                        <i class="shadow-xl cursor-pointer hover:transition-all hover:duration-75 hover:ease-out fa-brands fa-instagram hover:text-lightOrange"></i>
+                    </div>
+                    <div class="md:block hidden w-20 p-0.5 bg-white"></div>
+                </div>
+                <div class="flex flex-col gap-4 text-white md:justify-between md:items-center md:flex-row md:px-36">
+                    <ul class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+                        <li class="text-base">Lorem ipsum dolor sit amet |</li>
+                        <li class="text-base">Consectetur adipisicing elit |</li>
+                        <li class="text-base">Quisquam, quod |</li>
+                    </ul>
+                    <a href="mailto:example@gmail.com" class="font-bold transition duration-75 ease-in-out hover:text-lightOrange">example@gmail.com</a>
+                    <a href="tel:+917340869841" class="font-bold transition duration-75 ease-in-out hover:text-lightOrange">+91 7340-869841</a>
+                </div>
+            </div>
+            <div class="w-full py-3 bg-gradient-to-r from-lightOrange to-darkOrange">
+                <p class="text-center text-white">copyright © 2025 | <span class="text-2xl font-bold">Vcards</span><span class="font-bold">pay</span></p>
+            </div>
+         </footer>
+</body>
+</html>
